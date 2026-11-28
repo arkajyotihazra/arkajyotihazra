@@ -50,7 +50,6 @@ Here are some areas I'm working towards developing practical projects in:
 I'm always interested in connecting with engineering students, researchers, developers and professionals working in embedded systems, IoT, electronics and emerging technologies.
 
 - 💼 LinkedIn: https://www.linkedin.com/in/arkajyoti-hazra-98b5bb30b/
-- 📧 Email: arkajyoti.hazra.mtaeie28@heritageit.edu.in
 
 ---
 
